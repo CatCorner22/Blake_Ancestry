@@ -20,7 +20,7 @@
 
 | Person | Events | Sources |
 |--------|--------|---------|
-| **Blake Alan Reagan** | b. 25 Jan 1982 (**FAMILY**); attorney, Knoxville (**RECORD** — Tennessee BPR listing via Avvo); childhood **Seymour, Sevier Co.** (**RECORD** — plastic surgery consult 11/1997, `Docs.pdf` in Google Drive). | User; Drive `Docs.pdf`; [Avvo profile](https://www.avvo.com/attorneys/37902-tn-blake-reagan-1709283.html) |
+| **Blake Alan Reagan** | b. **25 Jan 1982** (**RECORD** — 2022 Uniform Residential Loan Application in Drive `Docs.pdf`; **FAMILY** prior); attorney, Knoxville (**RECORD** — Tennessee BPR via Avvo); **Seymour** association (**RECORD** — grandfather Ollie obit lists g-son **Blake A. Reagan**, 9 Jul 1983, Atchley Vol. III / [Smokykin I114089](https://www.smokykin.com/tng/getperson.php?personID=I114089&tree=Smokykin)). | Drive `Docs.pdf`; Avvo; Ollie obit |
 | **Clint Tyler Reagan** | b. 15 May 1985, Knoxville; d. 6 Aug 2005; bur. 10 Aug 2005, Atchley's Seymour Memory Gardens. | **RECORD** — *Knoxville News-Sentinel* 6 Aug 2005; Atchley Funeral Home; [Smokykin I159212](https://www.smokykin.com/tng/getperson.php?personID=I159212&tree=Smokykin) |
 
 ### Clint's autopsy (RECORD)
@@ -41,7 +41,7 @@ Drive: `Reagan.Clint.pdf` (duplicate copies).
 
 | Person | Detail | Sources |
 |--------|--------|---------|
-| **Alan Kent Reagan** (Alan K. Reagan) | Father; Seymour area; CEI office manager, Vaughn & Melton (**RECORD** — LinkedIn). Marriage to Debra **not dated** in indexes reviewed. Prior wife **"Lisa"** (**FAMILY**) — **no civil record found** in Smokykin or open web for *Alan K. Reagan + Lisa* (Knox/Sevier). | [Smokykin F59812](https://www.smokykin.com/tng/familygroup.php?familyID=F59812&tree=Smokykin); Clint obit |
+| **Alan Kent Reagan** (Alan K. Reagan) | Father; **Seymour** 1983 (**RECORD** — Ollie obit survivor); CEI office manager, Vaughn & Melton (**RECORD** — LinkedIn). Sibling **Danny Craig Reagan** (same obit). Marriage to Debra **not dated** — see `VITALS-TRACKER.md` (Fox vol. 4 vs 1982–86 gap). Prior wife **"Lisa"** (**FAMILY**) — no civil index hit yet. | F59812; Ollie obit S76; Clint obit |
 | **Debra Kay Seagle** (Debra S. Reagan) | Mother. Siblings per Clint obit: **Misty Seagle** (aunt); **Charles Eric "Chuck" Seagle** and Pauletta (uncle/aunt). | Clint obit; Smokykin F45767 |
 
 ---

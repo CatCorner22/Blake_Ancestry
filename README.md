@@ -13,6 +13,7 @@ Genealogy, DNA, and confirmed-record research for **Blake Alan Reagan** and alli
 - [GEDCOM-IMPORT.md](./GEDCOM-IMPORT.md) — Ancestry upload and privacy.
 - [VITALS-TRACKER.md](./VITALS-TRACKER.md) — Knox/Sevier birth and marriage targets (track **B**).
 - [VIRGINIA-REAGAN-LINE.md](./VIRGINIA-REAGAN-LINE.md) — pre-1794 deeds and pension **R8557** (track **A**).
+- [R8557-CHILDREN.md](./R8557-CHILDREN.md) — pension child list and Dupont attachment grades.
 
 ## Status
 

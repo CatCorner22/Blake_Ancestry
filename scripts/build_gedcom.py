@@ -92,10 +92,12 @@ def build() -> str:
         "M",
         birth="25 JAN 1982",
         birth_place="Knoxville, Knox, Tennessee, USA",
-        evidence="FAMILY",
+        evidence="RECORD",
         notes=[
-            "Attorney Knox TN; child residence Seymour per 1997 medical record Docs.pdf",
+            "Attorney Knoxville; Seymour childhood per Drive Docs.pdf",
+            "Grandson of Ollie Caswell Reagan per Atchley obit 9 Jul 1983 (Smokykin S76)",
         ],
+        sources=["Uniform Residential Loan Application 2022 Drive Docs.pdf DOB", "Smokykin Ollie I114089"],
         living_hint=True,
     )
     i_clint = person(
@@ -137,13 +139,25 @@ def build() -> str:
         notes=["First name only from family; marriage to Alan Kent Reagan unverified"],
         living_hint=True,
     )
+    i_danny = person(
+        "I",
+        "Danny Craig / Reagan",
+        "M",
+        evidence="RECORD",
+        notes=["Survivor Ollie C. Reagan obit 9 Jul 1983 Seymour"],
+        sources=["Atchley FH Vol III Smokykin S76"],
+        living_hint=True,
+    )
 
     f_parents = family(
         "F",
         i_alan,
         i_debra,
         evidence="COMPILED",
-        notes=["Marriage date/place not yet in open indexes"],
+        notes=[
+            "Marriage date/place not yet in open indexes",
+            "If Blake b. Jan 1982 legit: check Fox vol. 4 (1972-1981); if 1982-1986 see VITALS-TRACKER gap",
+        ],
         children=[i_blake, i_clint],
     )
 
@@ -190,7 +204,7 @@ def build() -> str:
         evidence="RECORD",
     )
 
-    f_alan_parents = family("F", i_ollie, i_billie, children=[i_alan])
+    f_alan_parents = family("F", i_ollie, i_billie, children=[i_alan, i_danny])
     f_debra_parents = family("F", i_charles, i_sylvia, children=[i_debra])
 
     # --- Great Reagan ---
