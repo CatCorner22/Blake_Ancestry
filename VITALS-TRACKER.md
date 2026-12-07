@@ -6,7 +6,7 @@ Status key: `OPEN` | `ORDERED` | `FOUND` | `NEGATIVE`
 |----|-------|-----|---------------|--------|-------|
 | V1 | Birth | Blake Alan Reagan, 25 Jan 1982 | Knox Co. vital records; TN birth index post-1908; delayed birth if any | **OPEN** | Family date; confirm with cert or hospital record |
 | V2 | Birth | Clint Tyler Reagan, 15 May 1985 | Knox Co. (place of birth in obit) | **FOUND** | Obit + autopsy; cert still optional |
-| V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | Fox, *Official Marriage Records*, **v. 3 (1945–1971)** or **v. 4 (1972–1981)**; McClung 976.87 SEVIER | **OPEN** | Blake b. 1982 → marriage likely **≤1981** (vol 3) or very early vol 4 |
+| V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | Fox, *Official Marriage Records*, **v. 3 (1945–1971)** or **v. 4 (1972–1981)**; McClung 976.87 SEVIER | **OPEN** | Couple + children COMPILED on [Smokykin F59812](https://www.smokykin.com/tng/familygroup.php?familyID=F59812&tree=Smokykin); date still missing |
 | V4 | Marriage / divorce | Alan + **Lisa** (prior) | Same Fox volumes groom index **REAGAN**; Knox Co. if they married in Knox | **OPEN** | Family lead only |
 | V5 | Birth | Debra Kay Seagle | TN birth index 1930s; SS-5 if obtainable | **OPEN** | Parents Charles/Sylvia dates known |
 | V6 | Birth | Alan K. Reagan | TN birth index ~1955–1965 (estimate from Blake 1982) | **OPEN** | No public date in Smokykin |
