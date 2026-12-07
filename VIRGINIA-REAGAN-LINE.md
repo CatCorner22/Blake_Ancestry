@@ -28,7 +28,8 @@ Dupont ancestor **Richard Reagan (1794–1883)** and the **Gatlinburg Timothy** 
 |-------------|--------|------------|
 | Marriage | Richard Ragan + Phebe Sample, **4 Oct 1815** | Rockingham VA loose marriage bonds (image on Ancestry) |
 | Will / estate | **Richard Ragan d. 1827** | Rockingham courthouse; *Bluff Mountain* book includes 1908 probate abstract |
-| Deed | Richard Ragan ↔ John Sheltman, delivery **25 Jul 1788** | Chalkley’s Augusta records (WeRelate cites) |
+| Deed | Tract delivered to **Richard Regan**, **25 Jul 1788** (Harrison → Sheltman chain) | Chalkley’s Augusta, Vol. 2, p. 11 ([WeRelate Richard Ragan (1)](https://www.werelate.org/wiki/Person:Richard_Ragan_%281%29)) |
+| Militia | **Richard Regan**, 2d Lieutenant, Capt. Daniel Smith’s Co., recommended **28 May 1778** | Rockingham records abstract, Chalkley |
 | Pension | Full **R8557** packet (not just transcript) | [Fold3](https://www.fold3.com) / National Archives |
 
 ## Compiled merge: Timothy ↔ Maj. Richard
