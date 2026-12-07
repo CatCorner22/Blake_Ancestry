@@ -171,7 +171,8 @@ def build() -> str:
         evidence="FAMILY",
         notes=[
             "December 1980, Sevier County per Blake (family); exact day and license file # OPEN",
-            "Verify in Fox Official Marriage Records vol. IV (1972-1981), McClung 976.87 SEVIER V. 4",
+            "COMPILED support: Debra Reagan Open to Hope bio (~33 years husband c. 2012 → ~1979–80)",
+            "Verify in Fox Official Marriage Records vol. IV (S149 1972-1981), McClung 976.87 SEVIER V. 4",
         ],
         children=[i_blake, i_clint],
     )

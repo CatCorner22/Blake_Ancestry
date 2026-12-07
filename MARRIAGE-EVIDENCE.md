@@ -25,6 +25,15 @@
 
 **Conclusion:** December 1980 Sevier is **credible** but still **not RECORD** until Fox **vol. IV (S149)** groom line or Ancestry **S58** file number is copied.
 
+## NEGATIVE — Alan + **Lisa** (prior marriage)
+
+| Search | Result |
+|--------|--------|
+| sortedbyname groom **REAGAN** + bride **Lisa** (multiple index pages) | **No** Alan K. Reagan × Lisa marriage line |
+| Open web / Leadership Sevier alumni | **Reagan, Lisa** (Brookside Resort, Class 2001) — **unrelated** unless you confirm kin; do not merge with Alan’s ex-wife **FAMILY** lead |
+
+Search Knox + Sevier **1975–1985** on Ancestry; if Alan married Lisa outside TN, try *U.S. Public Records Index* and divorce docket after marriage date is known.
+
 ## NEGATIVE (open web, Dec 2026)
 
 | Search | Result |

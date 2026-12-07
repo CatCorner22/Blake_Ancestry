@@ -28,11 +28,14 @@ Selected **Reagan** rows tying **Richard (1794)** descendants to land after his 
 | Date | Grantee / Grantor | Type | Book | Page |
 |------|-------------------|------|------|------|
 | 16 Jul 1883 | Josiah Reagan ← Reagan estate rows | Fee | P | 253 |
-| 16 Jul 1883 | John Reagan | Fee | P | 260 |
+| 16 Jul 1883 | John Reagan ← Huskey | Fee | P | 260 |
 | 5 Aug 1907 | Albert Reagan ← **Richard Reagan & W** | Fee | 10 | 239 |
+| 5 Aug 1907 | Alexander Reagan ← **Richard Reagan & W** | Fee | 10 | 238 |
 | 5 Aug 1907 | Josiah Reagan ← **Richard Reagan & W** | Fee | 10 | 242 |
 | 19 Dec 1908 | Albert Reagan; **Richard Reagan** | Fee | 12 | 578 |
 | 4 Jan 1909 | **Richard Reagan** ← Reagan, Daniel | Fee | 12 | 588 |
+
+Source: [Genealogy Trails Sevier deeds R](https://genealogytrails.com/tenn/sevier/deedsR.html) (verified Dec 2026).
 
 **Interpretation (COMPILED):** 1907–1909 fees involving **Richard Reagan & W** likely reflect **heirs/partition** after Richard (1794)’s 1883 death — matches *Reagans of Bluff Mountain* appendix on **1908 probate** (order book from SMHS).
 

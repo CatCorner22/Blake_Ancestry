@@ -17,6 +17,8 @@ Genealogy, DNA, and confirmed-record research for **Blake Alan Reagan** and alli
 - [SEVIER-LAND-GRANTS-RAGAN.md](./SEVIER-LAND-GRANTS-RAGAN.md) — Richard/Timothy Ragan grant numbers (track **A**).
 - [FOX-MARRIAGE-LOOKUP.md](./FOX-MARRIAGE-LOOKUP.md) — McClung/Fox worksheet for Alan + Debra (+ Lisa).
 - [VIRGINIA-REAGAN-LINE.md](./VIRGINIA-REAGAN-LINE.md) — pre-1794 deeds and pension **R8557** (track **A**).
+- [R8557-CHILDREN.md](./R8557-CHILDREN.md) · [ROCKINGHAM-CHALKLEY-EXCERPTS.md](./ROCKINGHAM-CHALKLEY-EXCERPTS.md) · [SEVIER-RAGAN-LAND.md](./SEVIER-RAGAN-LAND.md) — Virginia militia/deeds and Sevier grants.
+- [MARRIAGE-EVIDENCE.md](./MARRIAGE-EVIDENCE.md) · [FOX-MARRIAGE-LOOKUP.md](./FOX-MARRIAGE-LOOKUP.md) — Alan + Debra (track **B**).
 - [R8557-CHILDREN.md](./R8557-CHILDREN.md) — pension child list and Dupont attachment grades.
 - [SEVIER-RAGAN-LAND.md](./SEVIER-RAGAN-LAND.md) — grants #355 / #1290 and post-1883 deed index (Dupont line).
 - [BIRTH-MARRIAGE-INDEX-HITS.md](./BIRTH-MARRIAGE-INDEX-HITS.md) — sortedbyname Clint birth parents (RECORD).
