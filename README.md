@@ -4,7 +4,8 @@ Genealogy, DNA, and confirmed-record research for **Blake Alan Reagan** and alli
 
 ## Main document
 
-- [BLAKE-REAGAN-GENEALOGY.md](./BLAKE-REAGAN-GENEALOGY.md) — pedigree, cousin-marriage proof, DNA summary, Clint autopsy notes, and Ancestry.com worklist.
+- [BLAKE-REAGAN-GENEALOGY.md](./BLAKE-REAGAN-GENEALOGY.md) — pedigree through **Maj. Richard Ragan (Rev. War pension R8557)**; McCarter/Ogle 1804 pioneers; DNA; Clint autopsy.
+- [ANCESTRY-CLICK-GUIDE.md](./ANCESTRY-CLICK-GUIDE.md) — step-by-step Ancestry searches for your subscription.
 
 ## Status
 

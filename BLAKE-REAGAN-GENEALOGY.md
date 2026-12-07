@@ -215,12 +215,96 @@ If you upload 23andMe or MyHeritage raw data to AncestryDNA (or link accounts), 
 | Alan + Debra marriage date & place | Sevier/Knox marriage book |
 | Alan + Lisa prior marriage | Knox/Sevier marriage & divorce index |
 | Debra's birth date | SS-5 or TN birth index |
-| Richard Reagan (1794) parents | *Bluff Mountain* book appendix; Rockingham deeds; wills |
-| McCarter before James Jr. (1813) | Donald B. Reagan, *Smoky Mountain Clans* v.2 p.96 |
+| Richard Reagan (1794) parents | **Partially closed** — see §10; order *Bluff Mountain* for deeds |
+| McCarter before James Sr. (1782) | William McCarter + Ogle will 1803 (SC) via McClung booklet |
+| Timothy Reagan (1714) as patriline | LEAD — merges two Reagan immigrant stories; needs Y-DNA or will |
 
 ---
 
-## 9. Source log (abbreviated)
+## 10. Extended ascent — how far back is **proved**?
+
+### 10A. Reagan (your Dupont line) — to Virginia Revolution era
+
+| Gen | Person | Dates | Grade | Key record |
+|-----|--------|-------|-------|------------|
+| G6 | Richard Reagan × Phoebe Samples | 1794–1883 / 1794–1870 | **RECORD** | Gravestone 11 Jan 1794; VA m. 4 Oct 1815; Dupont Cemetery |
+| G7 | **Maj. Richard Ragan** × **Cecelia Creppy** | ~1745–**16 May 1827** / 1749–1841 | **RECORD** | Rev. War widow pension **W3 R8557** ([transcript](https://revwarapps.org/r8557.pdf)); Cecelia applied Harrisonburg 29 Mar 1837; pension granted Feb 1839 |
+| G8 | Moses Samples × Mary Rutherford | m. 30 Oct 1787 | **COMPILED** | Samples family Bible (McClung Collection); Phoebe's parent line |
+| G8? | Timothy Reagan × Mary (Nelson) Morrice | ~1714–1768 | **LEAD** | Donald B. Reagan compilations; Wardell pension index summary; **not** same file as Timothy of Gatlinburg without merge proof |
+
+**Pension file substance (RECORD):** Cecelia states Richard Ragan died **16 May 1827** in Harrisonburg; he served as **militia captain** during the Revolution; affidavits name son **Daniel** (b. 1772) and daughter Mary Van Pelt — aligning with compiled lists that include **Richard Reagan Jr. (1794)** as their child. Your line is therefore **documented to a Revolutionary War officer's widow's sworn statement**, then Tennessee migration.
+
+**Do not confuse:** The **Gatlinburg** Reagans (Timothy → Richard c.1777 → Julia Ann Shults) share a surname and region but are a **parallel immigrant story** until a primary record links Timothy 1714 to Maj. Richard 1745.
+
+### 10B. McCarter (Sylvia's line) — to 1804 Smokies pioneers
+
+| Gen | Person | Grade | Key record |
+|-----|--------|-------|------------|
+| Sylvia → Otha → Middleton → James Jr. | 1934–1996 → 1905–1980 → 1854–1925 → 1813–~1865 | **RECORD/COMPILED** | Atchley; 1920/1880 census |
+| James McCarter Jr. × Edna Abbott | m. ~1835 Sevier | **RECORD** | 1850 Sevier census hh 676, p.434b |
+| **James McCarter Sr.** × **Rebecca Ogle** | ~1782–1815 / 1782–~1870 | **RECORD** | 1850 household; **William Ogle will 1803** (Edgefield SC) names Rebecca & grandson William McCarter — UT McClung Huskey/Ogle booklet |
+| Rebecca's parents | **William "Old Billy" Ogle** × **Martha Jane Huskey** | **COMPILED+tradition** | Gatlinburg first settlers; cabin historic site; Delaware→NC→SC→TN 1804 wagon train |
+| James Sr.'s parents | William McCarter, Abbeville SC | **LEAD** | Smoky Mountain Clans v.2 p.62 |
+
+**Pioneer narrative (COMPILED):** James and Rebecca traveled with Martha Jane Huskey Ogle's party **1804** to Sevier; McCarters founded **Cartertown** (not White Oak Flats/Gatlinburg). Rev. **Robert Arthur McCarter** married **Ellen O. Ogle** — reinforcing Ogle-McCarter intermarriage in your tree.
+
+### 10C. Seagle (maternal) — NC → Sevier
+
+| Gen | Person | Grade | Key record |
+|-----|--------|-------|------------|
+| Charles × Sylvia | **RECORD** | Atchley 1991 |
+| Lloyd Manson × Rosetta Brown | **RECORD** | m. 8 Nov 1919 per obit; Lloyd d. 1980 |
+| John Jackson Seagle × Cynthia Justus | **RECORD** | John d. 1963 obit; **1880 Haywood Co. NC** census (Justice household — Cynthia age 9) |
+| Lewis Manson Segle × Martha Jane Woody | **COMPILED** | Buncombe/Madison NC → Sevier by 1920s |
+| Rosetta's parents | Samuel A. Brown × Mary Whaley | **RECORD** | Rosetta obit 1979 |
+
+---
+
+## 11. Master pedigree (condensed)
+
+```text
+Blake Alan Reagan (1982) ─ Clint Tyler Reagan (1985–2005)
+    │
+    ├── Alan K. Reagan
+    │     └── Ollie Caswell Reagan (1920–83) × Billie Jean Reagan (1933–07) [2nd cousins]
+    │           ├── Daniel Reagan Jr. (1891–1951) × Lula Rogers
+    │           │     └── John Reagan (1858) ──┐
+    │           └── Earl Franklin Reagan (1906–74) × Eula Loposser
+    │                 └── Albert Reagan (1871–1953) ──┤ brothers
+    │                       └── Josiah Reagan (1827–1903) × Mary Cagle (1834–1922)
+    │                             └── Richard Reagan (1794–1883) × Phoebe Samples
+    │                                   └── Maj. Richard Ragan (~1745–1827) × Cecelia Creppy (1749–1841)  [Pension R8557]
+    │
+    └── Debra Kay Seagle
+          └── Charles Robert Seagle (1931–91) × Sylvia Lee McCarter (1934–96)
+                ├── Lloyd Manson Seagle (1899–1980) × Rosetta Brown
+                │     └── John J. Seagle (1873–1963) × Cynthia Justus
+                └── Rev. Otha Olice McCarter (1905–80) × Zelma Shelton (1910–)
+                      └── Rev. Robert McCarter (1884–1952) × Ellen O. Ogle
+                            └── Middleton McCarter (1854–1925) × Sarah Tyson (m. 1874)
+                                  └── James McCarter Jr. (1813–~65) × Edna Abbott
+                                        └── James McCarter (~1782–1815) × Rebecca Ogle (~1804 pioneer)
+```
+
+---
+
+## 12. Ancestry workflow
+
+Step-by-step collection names and search strings: **[ANCESTRY-CLICK-GUIDE.md](./ANCESTRY-CLICK-GUIDE.md)** (added in this pass).
+
+---
+
+## 13. European DNA vs. paper trail
+
+| DNA signal | Paper alignment |
+|------------|-----------------|
+| 55.7% British & Irish | Ulster-Scots/English settlers: Ragan VA→TN; Ogle DE→NC; Samples/Rutherford VA |
+| R-L21 Y-haplogroup | Atlantic Celtic; common in Scots-Irish Reagan/Ragan families |
+| T1a1 mitochondrial | European macro-haplogroup; needs deeper FTDNA/complete mt for story |
+
+---
+
+## 14. Source log (abbreviated)
 
 | ID | Source | Used for |
 |----|--------|----------|
@@ -235,6 +319,10 @@ If you upload 23andMe or MyHeritage raw data to AncestryDNA (or link accounts), 
 | S9 | Genealogy Trails Sevier marriages | Middleton McCarter + Sarah Tyson |
 | S10 | WikiTree Reagan-206, Find a Grave Dupont | Richard/Phoebe dates |
 | S11 | Google Drive `Docs.pdf` | Blake childhood Seymour/Knox medical |
+| S12 | Rev. War pension R8557, Cecelia Ragan widow, 1837 ([revwarapps.org](https://revwarapps.org/r8557.pdf)) | Maj. Richard Ragan d. 1827; link to Richard 1794 generation |
+| S13 | 1880 Census Haywood Co. NC, Fines Creek, William G. Justice hh | Cynthia Justus, future Seagle ancestor |
+| S14 | William Ogle will 1803 / UT McClung Huskey-Ogle booklet | Rebecca Ogle McCarter in father’s will |
+| S15 | Wardell, *Revolutionary War Pension Extracts* (Ragan, Richard) | Pension rejection/grant timeline |
 
 ---
 
