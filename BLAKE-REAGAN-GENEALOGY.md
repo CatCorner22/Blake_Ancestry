@@ -214,7 +214,7 @@ If you upload 23andMe or MyHeritage raw data to AncestryDNA (or link accounts), 
 | Blake's exact birth hospital / cert | Knox vital records or family bible |
 | Alan + Debra marriage day & license # | Fox vol. 4 (**Dec 1980, Sevier** family) |
 | Alan + Lisa prior marriage | Knox/Sevier marriage & divorce index |
-| Debra's birth date | SS-5 or TN birth index |
+| Alan/Debra birth county on certificates | TN birth index (**dates FAMILY**) |
 | Richard Reagan (1794) parents | **Partially closed** — see §10; order *Bluff Mountain* for deeds |
 | McCarter before James Sr. (1782) | William McCarter + Ogle will 1803 (SC) via McClung booklet |
 | Timothy Reagan (1714) as patriline | LEAD — merges two Reagan immigrant stories; needs Y-DNA or will |
