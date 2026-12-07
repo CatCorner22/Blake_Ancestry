@@ -41,7 +41,7 @@ Drive: `Reagan.Clint.pdf` (duplicate copies).
 
 | Person | Detail | Sources |
 |--------|--------|---------|
-| **Alan Kent Reagan** (Alan K. Reagan) | Father; **Seymour** 1983 (**RECORD** — Ollie obit survivor); CEI office manager, Vaughn & Melton (**RECORD** — LinkedIn). Sibling **Danny Craig Reagan** (same obit). m. **Debra Kay Seagle**, **1980** (**FAMILY** — Blake); county/day/month to confirm in Fox vol. IV (1972–1981). Prior wife **"Lisa"** (**FAMILY**) — no civil index hit yet. | User; F59812; Ollie obit S76; Clint obit |
+| **Alan Kent Reagan** (Alan K. Reagan) | Father; **Seymour** 1983 (**RECORD** — Ollie obit survivor); CEI office manager, Vaughn & Melton (**RECORD** — LinkedIn). Sibling **Danny Craig Reagan** (same obit). m. **Debra Kay Seagle**, **December 1980**, **Sevier County** (**FAMILY** — Blake); calendar day + license to confirm in Fox vol. IV (1972–1981). Prior wife **"Lisa"** (**FAMILY**) — no civil index hit yet. | User; F59812; Ollie obit S76; Clint obit |
 | **Debra Kay Seagle** (Debra S. Reagan; indexed **DEBRA K SEAGLE** on Clint’s TN birth linkage) | Mother. Siblings per Clint obit: **Misty Seagle**; **Charles Eric "Chuck" Seagle** and Pauletta. | Clint obit; Smokykin F45767; [sortedbyname](https://sortedbyname.com/letter_r/reagan/index_3.html) parent index |
 
 ---
@@ -175,7 +175,7 @@ Log in at home; attach sources to a tree named **Blake Reagan — Confirmed**.
 ### Highest priority — prove your generation
 
 1. **Tennessee birth records** — Blake & Clint: Knox Co. births from 1982/1985 (if indexed). Collection: *Tennessee, U.S., Birth Records, 1908-2009* (and Knox register books if available).
-2. **Alan K. Reagan + Debra Seagle marriage** — **1980** (**FAMILY**); confirm date/place in Fox vol. **4** (1972–1981) or TN index. See `SEVIER-MARRIAGE-INDEX.md`.
+2. **Alan K. Reagan + Debra Seagle marriage** — **Dec 1980, Sevier** (**FAMILY**); confirm calendar day in Fox vol. **4** (1972–1981). See `SEVIER-MARRIAGE-INDEX.md`.
 3. **Alan + Lisa** — Search Knox & Sevier marriage indexes 1970–1990 for groom Reagan, Alan; verify divorce if any (**FAMILY** lead).
 
 ### Grandparent deaths (mostly indexed)
@@ -212,7 +212,7 @@ If you upload 23andMe or MyHeritage raw data to AncestryDNA (or link accounts), 
 | Gap | Suggested record |
 |-----|------------------|
 | Blake's exact birth hospital / cert | Knox vital records or family bible |
-| Alan + Debra marriage day/month & license | Fox vol. 4 (year **1980** known family) |
+| Alan + Debra marriage day & license # | Fox vol. 4 (**Dec 1980, Sevier** family) |
 | Alan + Lisa prior marriage | Knox/Sevier marriage & divorce index |
 | Debra's birth date | SS-5 or TN birth index |
 | Richard Reagan (1794) parents | **Partially closed** — see §10; order *Bluff Mountain* for deeds |

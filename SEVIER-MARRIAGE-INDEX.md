@@ -21,7 +21,7 @@ Smokykin treats Larry D. Fox / SMHS marriage abstracts as numbered **sources**. 
 | Kevin Alan Reagan / Sandra Kay Miller | 9 Mar 1985 | S58 file **07926** |
 | Ronald Dale Reagan / Sandra Ogle | *(date blank)* | S58 **42277** |
 
-**Alan K. Reagan / Debra Seagle ([F59812](https://www.smokykin.com/tng/familygroup.php?familyID=F59812&tree=Smokykin)):** married **1980** (**FAMILY**, Blake); should index in Fox **vol. IV (S149)**; **full date + S58 file # still OPEN** on Smokykin.
+**Alan K. Reagan / Debra Seagle ([F59812](https://www.smokykin.com/tng/familygroup.php?familyID=F59812&tree=Smokykin)):** **December 1980**, **Sevier County** (**FAMILY**, Blake); Fox **vol. IV (S149)**; **day + S58 file # OPEN**.
 
 ## Where Alan + Debra should appear (logic)
 
@@ -31,7 +31,7 @@ Smokykin treats Larry D. Fox / SMHS marriage abstracts as numbered **sources**. 
 | **Jan 1982 – Aug 1987** | Fox **vol. V** (S35) — or TN statewide marriage index |
 | **Knox County** instead of Sevier | Knox marriage books + Ancestry TN marriages (both counties) |
 
-Family year **1980** fits Fox **vol. IV (1972–1981)** exactly — prioritize groom index **REAGAN, ALAN** in that volume at McClung or on Ancestry.
+**December 1980, Sevier** fits Fox **vol. IV (1972–1981)** — search groom **REAGAN, ALAN** in Dec 1980 section at McClung or on Ancestry.
 
 ## Ancestry at-home (paid)
 

@@ -160,11 +160,11 @@ def build() -> str:
         "F",
         i_alan,
         i_debra,
-        marriage="1980",
+        marriage="DEC 1980",
         marriage_place="Sevier, Tennessee, USA",
         evidence="FAMILY",
         notes=[
-            "Marriage year 1980 per Blake (family); day/month and license image still OPEN",
+            "December 1980, Sevier County per Blake (family); exact day and license file # OPEN",
             "Verify in Fox Official Marriage Records vol. IV (1972-1981), McClung 976.87 SEVIER V. 4",
         ],
         children=[i_blake, i_clint],

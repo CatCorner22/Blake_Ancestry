@@ -8,7 +8,7 @@ Use this at **McClung** or on **Ancestry** with the same index logic Smokykin us
 |-------|----------------|
 | Groom | **REAGAN, ALAN** or **REAGAN, ALAN K** |
 | Bride | **SEAGLE, DEBRA** / **SEAGLE, DEBRA K** |
-| Window | **1980** (**FAMILY** — Blake); confirm exact date in Fox **vol. 4** |
+| Window | **December 1980**, **Sevier County** (**FAMILY**); confirm day + file # in Fox **vol. 4** |
 | Counties | **Sevier** first, then **Knox** |
 
 ## Volumes (McClung 976.87 SEVIER)
