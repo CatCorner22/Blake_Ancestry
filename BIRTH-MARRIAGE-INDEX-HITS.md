@@ -14,6 +14,8 @@ Public extracts only — no Social Security numbers stored in this repo.
 
 Use this to verify Ancestry *Tennessee Birth Records* search: parents’ names should match.
 
+**Do not confuse:** Clint’s **SS-5** was filed **7 Dec 1989** in Knoxville (sortedbyname cites NUMIDENT) — that is an **SSN application date**, not the parents’ marriage date.
+
 ## FAMILY — dates from Blake (confirm on certificates)
 
 | Person | Date | Marriage |

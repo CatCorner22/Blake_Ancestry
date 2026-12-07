@@ -19,8 +19,9 @@
 
 | Source | Quote / inference |
 |--------|-------------------|
-| [Open to Hope — Debra Reagan author bio](https://www.opentohope.com/author/dreagan/) | “Husband of **33 years**” (bio text on grief articles) |
-| Same site, [“The End of Grief: ‘Are We There Yet?’”](https://www.opentohope.com/author/dreagan/) | Opens **2012** calendar; **6½ years** since Clint died Aug 2005 → article ~early **2012** |
+| [Open to Hope — Debra Reagan author bio](https://www.opentohope.com/author/dreagan/) | “Husband of **33 years**”; names husband **Alan** in Father’s Day tribute |
+| [“The End of Grief: ‘Are We There Yet?’”](https://www.opentohope.com/author/dreagan/) | Opens **2012** calendar; **6½ years** since Clint died Aug 2005 → article ~early **2012** |
+| [“A Marriage Survives the Loss of a Child”](https://www.opentohope.com/author/dreagan/) | **~7 years** after Clint’s death → ~**2012**; marriage still intact |
 | Math | 2012 − 33 ≈ **1979**; **Dec 1980** fits within rounding (“33 years”) or a bio updated after 2011 |
 
 **Conclusion:** December 1980 Sevier is **credible** but still **not RECORD** until Fox **vol. IV (S149)** groom line or Ancestry **S58** file number is copied.

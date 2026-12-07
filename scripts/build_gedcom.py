@@ -125,6 +125,7 @@ def build() -> str:
         evidence="FAMILY",
         notes=[
             "DOB 7/21/1952 per Blake; birth place/certificate OPEN",
+            "Seymour 1983 per grandfather Ollie obit (Find a Grave 67722179 / Atchley Vol III)",
             "Prior marriage to Lisa (FAMILY) — verify Knox/Sevier marriage index",
             "Mark Living in Ancestry after import",
         ],

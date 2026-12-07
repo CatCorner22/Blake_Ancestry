@@ -20,9 +20,19 @@ Primary file: [revwarapps.org/r8557.pdf](https://revwarapps.org/r8557.pdf)
 | Unnamed **younger son** | Wardell: “younger son mentioned but not named” — align with **Richard Reagan Jr. (1794)** — **LEAD** until 1827 estate names him |
 | Initial widow claim | Wardell: Cecelia application **1837 rejected** (insufficient 6-month service proof); pension **granted Feb 1839** after affidavits |
 
+## Wardell abstract (pension file summary)
+
+From Patrick G. Wardell, *Virginia/West Virginia Genealogical Data from Revolutionary War Pension and Bounty Land Warrant Records*, Vol. X (cited on [WeRelate Richard Ragan (1)](https://www.werelate.org/wiki/Person:Richard_Ragan_%281%29)):
+
+- Soldier **d. 16 May 1827**, Harrisonburg; widow **Cecelia**.
+- Children named in pension process: **Daniel b. 1772**; **Mary** (m. **Benjamin Van Pelt**); **younger son mentioned but not named** in Wardell — align with **Richard Jr. (1794)** as **COMPILED**.
+- Widow claim **rejected 1837**, granted **Feb 1839**; daughter **Mary Van Pelt** pension **1850 rejected**; widow **d. 1855** per Wardell.
+
 ## Siblings of Richard Reagan Jr. (1794) — COMPILED
 
-These names align pension **Daniel (b. 1772)** with compiled Rockingham literature (e.g. WeRelate family page, *Bluff Mountain* tradition). Treat as **COMPILED** until each link is cited to a will, deed, or parish record on Ancestry/Fold3.
+These names align pension **Daniel (b. 1772)** with compiled Rockingham literature (e.g. [WeRelate family page](https://www.werelate.org/wiki/Family:Richard_Ragan_and_Cecelia_Creppy_%281%29), *Bluff Mountain* tradition). Treat as **COMPILED** until each link is cited to a will, deed, or parish record on Ancestry/Fold3.
+
+**Date hygiene:** WeRelate lists Richard Jr. death **8 Mar 1863** at Cusicks Cross — **conflicts** with Dupont-Reagan Cemetery **8 Mar 1883** on [Smokykin I113799 / F41312](https://www.smokykin.com/tng/familygroup.php?familyID=F41312&tree=Smokykin). **Prefer 1883** for your GEDCOM until a primary burial record proves otherwise.
 
 | # | Name | Approx. birth | Notes |
 |---|------|---------------|--------|
