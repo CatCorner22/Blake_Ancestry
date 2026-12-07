@@ -9,7 +9,7 @@ Status key: `OPEN` | `ORDERED` | `FOUND` | `NEGATIVE`
 | V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | **Dec 1980, Sevier Co. (FAMILY)** → Fox **v. 4** groom **REAGAN, ALAN**; Ancestry TN marriages / S58 | **PARTIAL** | Open-web **NEGATIVE** for license line; **COMPILED** ~1979–80 from [Debra Reagan Open to Hope bio](https://www.opentohope.com/author/dreagan/) (“33 years” c. 2012); see [MARRIAGE-EVIDENCE.md](./MARRIAGE-EVIDENCE.md); day + file # **OPEN** |
 | V4 | Marriage / divorce | Alan + **Lisa** (prior) | Same Fox volumes groom index **REAGAN**; Knox Co. if they married in Knox | **OPEN** | Family lead only |
 | V5 | Birth | Debra Kay Seagle, **6 Aug 1956** | TN birth index; confirm county/hospital | **PARTIAL** | Date **FAMILY** (Blake); parents Charles/Sylvia |
-| V6 | Birth | Alan K. Reagan, **21 Jul 1952** | TN birth index; confirm county | **PARTIAL** | Date **FAMILY** (Blake); Ollie obit 1983; brother Danny Craig |
+| V6 | Birth | Alan K. Reagan, **21 Jul 1952** | TN birth index 1952; confirm county | **PARTIAL** | DOB **FAMILY**; Seymour **1983** **RECORD** — [Ollie obit](./OLLIE-OBIT-EXCERPT.md); brother Danny Craig |
 | V7 | Death | (verify) Ollie C. Reagan | TN death cert **#22960**, 1983 | **FOUND** | Index + Atchley |
 | V8 | Marriage | Lloyd Seagle + Rosetta Brown | Fox or Atchley note **m. 8 Nov 1919** | **FOUND** | Obit abstract |
 | V9 | Marriage | Otha McCarter + Zelma Shelton | Sevier index **18 Oct 1925** | **FOUND** | Smokykin F14028 |
