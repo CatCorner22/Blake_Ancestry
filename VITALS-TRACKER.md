@@ -8,8 +8,8 @@ Status key: `OPEN` | `ORDERED` | `FOUND` | `NEGATIVE`
 | V2 | Birth | Clint Tyler Reagan, 15 May 1985 | Knox Co. (place of birth in obit) | **FOUND** | Obit + autopsy; TN birth index lists parents **ALAN K REAGAN** + **DEBRA K SEAGLE** ([sortedbyname.com](https://sortedbyname.com/letter_r/reagan/index_3.html) excerpt — do not republish SSN) |
 | V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | **Dec 1980, Sevier Co. (FAMILY)** → Fox **v. 4** groom **REAGAN, ALAN**; Ancestry TN marriages / S58 | **PARTIAL** | Day of month + file # **OPEN**; [Smokykin F59812](https://www.smokykin.com/tng/familygroup.php?familyID=F59812&tree=Smokykin) |
 | V4 | Marriage / divorce | Alan + **Lisa** (prior) | Same Fox volumes groom index **REAGAN**; Knox Co. if they married in Knox | **OPEN** | Family lead only |
-| V5 | Birth | Debra Kay Seagle | TN birth index 1930s; SS-5 if obtainable | **OPEN** | Parents Charles/Sylvia dates known |
-| V6 | Birth | Alan K. Reagan | TN birth index ~1955–1965 (estimate from Blake 1982) | **OPEN** | Adult with son Blake per Ollie obit **9 Jul 1983** (g-son **Blake A. Reagan**); brother **Danny Craig Reagan** Seymour |
+| V5 | Birth | Debra Kay Seagle, **6 Aug 1956** | TN birth index; confirm county/hospital | **PARTIAL** | Date **FAMILY** (Blake); parents Charles/Sylvia |
+| V6 | Birth | Alan K. Reagan, **21 Jul 1952** | TN birth index; confirm county | **PARTIAL** | Date **FAMILY** (Blake); Ollie obit 1983; brother Danny Craig |
 | V7 | Death | (verify) Ollie C. Reagan | TN death cert **#22960**, 1983 | **FOUND** | Index + Atchley |
 | V8 | Marriage | Lloyd Seagle + Rosetta Brown | Fox or Atchley note **m. 8 Nov 1919** | **FOUND** | Obit abstract |
 | V9 | Marriage | Otha McCarter + Zelma Shelton | Sevier index **18 Oct 1925** | **FOUND** | Smokykin F14028 |

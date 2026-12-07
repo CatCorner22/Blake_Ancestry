@@ -44,18 +44,26 @@
 1 NAME Alan Kent / Reagan
 1 SEX M
 1 RESN privacy
+1 BIRT
+2 DATE 21 JUL 1952
+2 PLAC Tennessee, USA
 1 FAMC @F12@
 1 FAMS @F7@
-1 _EVID COMPILED
+1 _EVID FAMILY
+1 NOTE DOB 7/21/1952 per Blake; birth place/certificate OPEN
 1 NOTE Prior marriage to Lisa (FAMILY) — verify Knox/Sevier marriage index
 1 NOTE Mark Living in Ancestry after import
 0 @I4@ INDI
 1 NAME Debra Kay / Seagle
 1 SEX F
 1 RESN privacy
+1 BIRT
+2 DATE 6 AUG 1956
+2 PLAC Tennessee, USA
 1 FAMC @F15@
 1 FAMS @F7@
-1 _EVID COMPILED
+1 _EVID FAMILY
+1 NOTE DOB 8/6/1956 per Blake; birth place/certificate OPEN
 1 NOTE Also Debra S. Reagan; mark Living after import
 1 NOTE Birth index for son Clint: mother DEBRA K SEAGLE (sortedbyname TN birth linkage)
 0 @I5@ INDI

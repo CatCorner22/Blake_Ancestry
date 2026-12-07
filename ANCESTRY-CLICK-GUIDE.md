@@ -8,6 +8,8 @@ Use this with your **paid Ancestry** login at home. Create a tree: **Blake Reaga
 
 | Person | Search string | Collections to open first |
 |--------|---------------|---------------------------|
+| Alan K. Reagan | b. **21 Jul 1952**, TN | Tennessee Birth Records; 1950 census (child of Ollie if in household) |
+| Debra Kay Seagle | b. **6 Aug 1956**, TN | Tennessee Birth Records; parents Charles/Sylvia Sevier |
 | Blake Alan Reagan | b. 1982, Knox Co. TN | Tennessee Birth Records; U.S. Public Records Index |
 | Clint Tyler Reagan | d. 6 Aug 2005, Seymour | Tennessee Deaths 1969–2009; Newspapers.com (*News-Sentinel*) |
 | Alan K. Reagan + Debra Seagle | **Dec 1980**, **Sevier** (**FAMILY**); confirm day | *Tennessee, U.S., Marriage Records, 1780–2002*; Fox **vol. IV**; S58 groom `REAGAN ALAN K`, bride `SEAGLE DEBRA` |
