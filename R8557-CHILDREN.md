@@ -16,6 +16,8 @@ Primary file: [revwarapps.org/r8557.pdf](https://revwarapps.org/r8557.pdf)
 | Child | Pension evidence |
 |-------|------------------|
 | **Daniel Ragan** | Affidavit 29 Mar 1837: aged 64–65, **born 1772** per parents; recalls father’s Indian campaign when affiant was 5–6 |
+| **Mary** (m. **Benjamin Van Pelt**) | Wardell pension abstract; son-in-law affidavit in file |
+| Unnamed **younger son** | Wardell abstract (Rev. War pension data, Vol. X) — likely **Richard Reagan Jr. (1794)** but not named in transcript — **LEAD** until 1827 estate or deed names him |
 
 ## Siblings of Richard Reagan Jr. (1794) — COMPILED
 
@@ -42,6 +44,14 @@ Maj. Richard Ragan (d. 1827) × Cecelia Creppy
 ```
 
 **Grade:** Richard Jr. as **son** of Maj. Richard + Cecelia is **COMPILED** (consistent with Daniel’s pension affidavit naming the same father, and with East TN migration), but the GEDCOM does not assert Timothy Reagan (1714) as father of Maj. Richard until a primary deed/will is attached.
+
+## Rockingham deeds & court (COMPILED leads)
+
+| Event | Citation | Grade |
+|-------|----------|--------|
+| Deed delivery to **Richard Regan**, **25 Jul 1788** | Chalkley, Harrison→Sheltman tract (WeRelate [Richard Ragan (1)](https://www.werelate.org/wiki/Person:Richard_Ragan_%281%29)) | COMPILED |
+| **Capt./Maj. Richard Reagan** militia officer | Rockingham court recommendations 1778–1780 (same page) | COMPILED |
+| Estate **1827** | Many wills lost in 1864 fire; re-recorded Will Book A — [LVA reels 667–675](https://ead.lib.virginia.edu/vivaxtf/view?docId=lva%2Fvi01541.xml); Pippenger *Index to Virginia Estates* | Primary pull |
 
 ## Ancestry actions (track A)
 

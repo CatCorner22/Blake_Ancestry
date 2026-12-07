@@ -18,7 +18,7 @@ Dupont ancestor **Richard Reagan (1794–1883)** and the **Gatlinburg Timothy** 
 |---------|---------|--------|-------|
 | **Richard Ragan** | **#355** (Book 1) | [WeRelate land grant transcript](https://www.werelate.org/wiki/Transcript:Land_Grants_of_Sevier_County) | **COMPILED** — no acreage in transcript |
 | **Richard Ragan** | **#300** | [Genealogy Trails Sevier index](https://genealogytrails.com/tenn/sevier/lgSevier.html) | **COMPILED** — numbering may differ by book |
-| **Timothy Ragan** | **#1290** / **#1358** | Same indexes | **COMPILED** |
+| **Timothy Ragan** | **#1358** | [Genealogy Trails lgSevier.html](https://genealogytrails.com/tenn/sevier/lgSevier.html) | **COMPILED** |
 
 **Interpretation:** A Richard Ragan held French Broad / Sevier territory while Rockingham Richard was alive — likely a **son or nephew** migrating before death (1794 Richard or Gatlinburg line), not the 1827 decedent personally. Pull **Tennessee State Library** microfilm for grant #300/355 for dates and chain of title.
 

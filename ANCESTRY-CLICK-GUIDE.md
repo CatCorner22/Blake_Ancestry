@@ -51,7 +51,7 @@ For **Ollie**, **Billie**, **Charles**, **Sylvia**, **Debra** (if born ≤1950),
 | 1 | Richard Reagan & Phoebe Samples | Marriage **4 Oct 1815**, Rockingham VA | *Virginia, U.S., Marriages, 1785–1940* |
 | 2 | Richard Reagan (1794–1883) | Grave; 1850–1880 Sevier | Census + Find a Grave 60849647 |
 | 3 | **Maj. Richard Ragan** (d. **16 May 1827**) | Rev War pension **R8557** | *Revolutionary War Pensions* / Fold3 / [revwarapps.org R8557](https://revwarapps.org/r8557.pdf) |
-| 4 | **Cecelia (Creppy) Ragan** | Widow pension 1837; d. 1841 | Same pension file; names children including **Daniel** and **Richard** |
+| 4 | **Cecelia (Creppy) Ragan** | Widow pension 1837; d. 1841 | Same pension file; **Daniel b. 1772** affidavit (**RECORD**) — see [R8557-CHILDREN.md](./R8557-CHILDREN.md) |
 | 5 | Moses Samples & Mary Rutherford | m. 1787 | *McClung* Samples Bible (Knoxville) — manual |
 
 **Ancestry:** Search **Richard Ragan** + Rockingham + 1827; open widow **Cecelia** pension — confirms your Dupont line descends from a **Revolutionary War captain's** household (not the same as proving every intermediate link without the Bluff Mountain book).

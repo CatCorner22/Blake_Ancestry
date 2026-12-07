@@ -42,7 +42,7 @@ Drive: `Reagan.Clint.pdf` (duplicate copies).
 | Person | Detail | Sources |
 |--------|--------|---------|
 | **Alan Kent Reagan** (Alan K. Reagan) | Father; **Seymour** 1983 (**RECORD** — Ollie obit survivor); CEI office manager, Vaughn & Melton (**RECORD** — LinkedIn). Sibling **Danny Craig Reagan** (same obit). Marriage to Debra **not dated** — see `VITALS-TRACKER.md` (Fox vol. 4 vs 1982–86 gap). Prior wife **"Lisa"** (**FAMILY**) — no civil index hit yet. | F59812; Ollie obit S76; Clint obit |
-| **Debra Kay Seagle** (Debra S. Reagan) | Mother. Siblings per Clint obit: **Misty Seagle** (aunt); **Charles Eric "Chuck" Seagle** and Pauletta (uncle/aunt). | Clint obit; Smokykin F45767 |
+| **Debra Kay Seagle** (Debra S. Reagan; indexed **DEBRA K SEAGLE** on Clint’s TN birth linkage) | Mother. Siblings per Clint obit: **Misty Seagle**; **Charles Eric "Chuck" Seagle** and Pauletta. | Clint obit; Smokykin F45767; [sortedbyname](https://sortedbyname.com/letter_r/reagan/index_3.html) parent index |
 
 ---
 

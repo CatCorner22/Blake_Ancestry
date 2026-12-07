@@ -110,7 +110,11 @@ def build() -> str:
         death_place="Seymour, Sevier, Tennessee, USA",
         burial_place="Atchley's Seymour Memory Gardens, Sevier, Tennessee",
         evidence="RECORD",
-        sources=["Knoxville News-Sentinel 2005-08-06", "Autopsy A05-255"],
+        sources=[
+            "Knoxville News-Sentinel 2005-08-06",
+            "Autopsy A05-255",
+            "TN birth index parents ALAN K REAGAN + DEBRA K SEAGLE",
+        ],
     )
     i_alan = person(
         "I",
@@ -128,7 +132,10 @@ def build() -> str:
         "Debra Kay / Seagle",
         "F",
         evidence="COMPILED",
-        notes=["Also Debra S. Reagan; mark Living after import"],
+        notes=[
+            "Also Debra S. Reagan; mark Living after import",
+            "Birth index for son Clint: mother DEBRA K SEAGLE (sortedbyname TN birth linkage)",
+        ],
         living_hint=True,
     )
     i_lisa = person(
@@ -205,7 +212,25 @@ def build() -> str:
     )
 
     f_alan_parents = family("F", i_ollie, i_billie, children=[i_alan, i_danny])
-    f_debra_parents = family("F", i_charles, i_sylvia, children=[i_debra])
+    i_misty = person(
+        "I",
+        "Misty / Seagle",
+        "F",
+        evidence="RECORD",
+        sources=["Clint obit 2005 aunt Misty Seagle"],
+        living_hint=True,
+    )
+    i_chuck = person(
+        "I",
+        'Charles Eric "Chuck" / Seagle',
+        "M",
+        evidence="RECORD",
+        sources=["Clint obit; Smokykin F45767"],
+        living_hint=True,
+    )
+    f_debra_parents = family(
+        "F", i_charles, i_sylvia, children=[i_debra, i_misty, i_chuck]
+    )
 
     # --- Great Reagan ---
     i_daniel_jr = person(
