@@ -16,8 +16,9 @@ Primary file: [revwarapps.org/r8557.pdf](https://revwarapps.org/r8557.pdf)
 | Child | Pension evidence |
 |-------|------------------|
 | **Daniel Ragan** | Affidavit 29 Mar 1837: aged 64–65, **born 1772** per parents; recalls father’s Indian campaign when affiant was 5–6 |
-| **Mary** (m. **Benjamin Van Pelt**) | Wardell pension abstract; son-in-law affidavit in file |
-| Unnamed **younger son** | Wardell abstract (Rev. War pension data, Vol. X) — likely **Richard Reagan Jr. (1794)** but not named in transcript — **LEAD** until 1827 estate or deed names him |
+| **Mary** (m. **Benjamin Van Pelt**) | Wardell pension abstract; son-in-law affidavit; daughter **Mary Van Pelt** pension **1850 rejected** |
+| Unnamed **younger son** | Wardell: “younger son mentioned but not named” — align with **Richard Reagan Jr. (1794)** — **LEAD** until 1827 estate names him |
+| Initial widow claim | Wardell: Cecelia application **1837 rejected** (insufficient 6-month service proof); pension **granted Feb 1839** after affidavits |
 
 ## Siblings of Richard Reagan Jr. (1794) — COMPILED
 

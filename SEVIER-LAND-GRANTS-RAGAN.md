@@ -6,10 +6,10 @@ Compiled from public transcripts; confirm dates and acreage on **TSLA** microfil
 
 | Grant # | Grantee | Book (WeRelate) | Book / index (Genealogy Trails) | Watershed / notes |
 |--------|---------|-----------------|----------------------------------|-------------------|
-| **355** | Richard Ragan | #1 | *(not in GT numeric list as 355)* | No acreage in WeRelate row |
-| **300** | Richard Ragan | — | **RAGAN-Richard Grant #300** | GT index; **not** the same numbering as grant 355 — verify both on film |
-| **1290** | Timothy Ragan | #2 | **RAGAN-Timothy Grant #1358** | GT lists **1358**; WeRelate lists **1290** — likely same man, different tabulation |
-| **1358** | Timothy Ragan | — | GT index | See above |
+| **355** | Richard Ragan | **Book #1** | *(GT alpha index lists “RAGAN-Richard #300”, not #355)* | WeRelate row has **no watershed** — pull film |
+| **300** | *(GT: Richard Ragan)* | — | **RAGAN-Richard Grant #300** | **Do not confuse** with WeRelate grant **300 = Jean Calvert** (different numbering scheme) |
+| **1290** | Timothy Ragan | **Book #2** | **RAGAN-Timothy Grant #1358** | Same Timothy, two index tabulations (WeRelate **1290** vs GT **1358**) |
+| **1358** | Timothy Ragan | — | GT numeric index | Pair with **1290** on TSLA film |
 
 **Sources:**
 

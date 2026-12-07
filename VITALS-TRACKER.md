@@ -6,7 +6,7 @@ Status key: `OPEN` | `ORDERED` | `FOUND` | `NEGATIVE`
 |----|-------|-----|---------------|--------|-------|
 | V1 | Birth | Blake Alan Reagan, 25 Jan 1982 | Knox Co. vital records; TN birth index post-1908; delayed birth if any | **PARTIAL** | DOB on 2022 loan application in Drive `Docs.pdf`; state birth cert still **OPEN** |
 | V2 | Birth | Clint Tyler Reagan, 15 May 1985 | Knox Co. (place of birth in obit) | **FOUND** | Obit + autopsy; TN birth index lists parents **ALAN K REAGAN** + **DEBRA K SEAGLE** ([sortedbyname.com](https://sortedbyname.com/letter_r/reagan/index_3.html) excerpt — do not republish SSN) |
-| V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | **Dec 1980, Sevier Co. (FAMILY)** → Fox **v. 4** groom **REAGAN, ALAN**; Ancestry TN marriages / S58 | **PARTIAL** | No sortedbyname marriage line yet (cf. [BIRTH-MARRIAGE-INDEX-HITS.md](./BIRTH-MARRIAGE-INDEX-HITS.md)); day + file # **OPEN** |
+| V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | **Dec 1980, Sevier Co. (FAMILY)** → Fox **v. 4** groom **REAGAN, ALAN**; Ancestry TN marriages / S58 | **PARTIAL** | Open-web **NEGATIVE** for license line; **COMPILED** ~1979–80 from [Debra Reagan Open to Hope bio](https://www.opentohope.com/author/dreagan/) (“33 years” c. 2012); see [MARRIAGE-EVIDENCE.md](./MARRIAGE-EVIDENCE.md); day + file # **OPEN** |
 | V4 | Marriage / divorce | Alan + **Lisa** (prior) | Same Fox volumes groom index **REAGAN**; Knox Co. if they married in Knox | **OPEN** | Family lead only |
 | V5 | Birth | Debra Kay Seagle, **6 Aug 1956** | TN birth index; confirm county/hospital | **PARTIAL** | Date **FAMILY** (Blake); parents Charles/Sylvia |
 | V6 | Birth | Alan K. Reagan, **21 Jul 1952** | TN birth index; confirm county | **PARTIAL** | Date **FAMILY** (Blake); Ollie obit 1983; brother Danny Craig |
@@ -18,8 +18,8 @@ Status key: `OPEN` | `ORDERED` | `FOUND` | `NEGATIVE`
 
 | Call number | Coverage |
 |-------------|----------|
-| 976.87 SEVIER v. 3 | Marriages **1945–1971** ← **start here for Alan/Debra** |
-| 976.87 SEVIER v. 4 | Marriages **1972–1981** |
+| 976.87 SEVIER v. 3 | Marriages **1945–1971** |
+| 976.87 SEVIER v. 4 | Marriages **1972–1981** ← **Dec 1980 Alan/Debra** |
 | 976.87 SEVIER v. 5 | **1982–Aug. 1987** (Smokykin [S35](https://www.smokykin.com/tng/showsource.php?sourceID=S35&tree=Smokykin); ISBN 1-890150-00-7) |
 
 **McClung vs. published Fox:** Library call number for vol. 5 is often **Jan.–Aug. 1987** only; the Society’s **1982–1987** volume may include Alan+Debra if married in that span — check groom index **REAGAN, ALAN** in both.

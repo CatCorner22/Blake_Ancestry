@@ -366,6 +366,25 @@ def build() -> str:
         children=[i_josiah],
     )
 
+    i_daniel1772 = person(
+        "I",
+        "Daniel / Ragan",
+        "M",
+        birth="1772",
+        birth_place="Rockingham, Virginia, USA",
+        evidence="RECORD",
+        notes=["Affidavit in widow pension R8557, 29 Mar 1837"],
+        sources=["revwarapps.org/r8557.pdf", "Wardell Rev War Pension Vol X"],
+    )
+    i_mary_vanpelt_r = person(
+        "I",
+        "Mary / Ragan",
+        "F",
+        birth="ABT 1789",
+        evidence="COMPILED",
+        notes=["m. Benjamin Van Pelt per Wardell abstract R8557"],
+        sources=["Wardell Rev War Pension Vol X"],
+    )
     i_maj_richard = person(
         "I",
         "Richard / Ragan",
@@ -403,7 +422,7 @@ def build() -> str:
         i_cecelia,
         marriage="ABT 1766",
         marriage_place="Augusta, Virginia, USA",
-        children=[i_richard],
+        children=[i_daniel1772, i_mary_vanpelt_r, i_richard],
     )
     f_samples = family("F", i_moses_s, i_mary_r, children=[i_phoebe])
 
