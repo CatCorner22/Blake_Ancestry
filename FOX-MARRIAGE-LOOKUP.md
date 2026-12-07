@@ -15,7 +15,7 @@ Use this at **McClung** or on **Ancestry** with the same index logic Smokykin us
 
 | Vol. | Years | Priority |
 |------|-------|----------|
-| **4** | 1972–1981 | **1** — if married ≤ Dec 1981 |
+| **4** | 1972–1981 | **1** — **1980 marriage year** |
 | **5** | 1982–1987 (Society pub.) or Jan–Aug 1987 (some shelf labels) | **2** — if married 1982+ |
 | **3** | 1945–1971 | Low unless bride/groom age suggests teen marriage |
 
