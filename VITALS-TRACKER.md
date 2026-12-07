@@ -6,7 +6,7 @@ Status key: `OPEN` | `ORDERED` | `FOUND` | `NEGATIVE`
 |----|-------|-----|---------------|--------|-------|
 | V1 | Birth | Blake Alan Reagan, 25 Jan 1982 | Knox Co. vital records; TN birth index post-1908; delayed birth if any | **PARTIAL** | DOB on 2022 loan application in Drive `Docs.pdf`; state birth cert still **OPEN** |
 | V2 | Birth | Clint Tyler Reagan, 15 May 1985 | Knox Co. (place of birth in obit) | **FOUND** | Obit + autopsy; TN birth index lists parents **ALAN K REAGAN** + **DEBRA K SEAGLE** ([sortedbyname.com](https://sortedbyname.com/letter_r/reagan/index_3.html) excerpt — do not republish SSN) |
-| V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | **Dec 1980, Sevier Co. (FAMILY)** → Fox **v. 4** groom **REAGAN, ALAN**; Ancestry TN marriages / S58 | **PARTIAL** | Day of month + file # **OPEN**; [Smokykin F59812](https://www.smokykin.com/tng/familygroup.php?familyID=F59812&tree=Smokykin) |
+| V3 | Marriage | Alan K. Reagan + Debra Kay Seagle | **Dec 1980, Sevier Co. (FAMILY)** → Fox **v. 4** groom **REAGAN, ALAN**; Ancestry TN marriages / S58 | **PARTIAL** | No sortedbyname marriage line yet (cf. [BIRTH-MARRIAGE-INDEX-HITS.md](./BIRTH-MARRIAGE-INDEX-HITS.md)); day + file # **OPEN** |
 | V4 | Marriage / divorce | Alan + **Lisa** (prior) | Same Fox volumes groom index **REAGAN**; Knox Co. if they married in Knox | **OPEN** | Family lead only |
 | V5 | Birth | Debra Kay Seagle, **6 Aug 1956** | TN birth index; confirm county/hospital | **PARTIAL** | Date **FAMILY** (Blake); parents Charles/Sylvia |
 | V6 | Birth | Alan K. Reagan, **21 Jul 1952** | TN birth index; confirm county | **PARTIAL** | Date **FAMILY** (Blake); Ollie obit 1983; brother Danny Craig |

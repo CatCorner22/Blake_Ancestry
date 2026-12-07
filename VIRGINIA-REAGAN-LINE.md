@@ -16,11 +16,11 @@ Dupont ancestor **Richard Reagan (1794–1883)** and the **Gatlinburg Timothy** 
 
 | Grantee | Grant # | Source | Grade |
 |---------|---------|--------|-------|
-| **Richard Ragan** | **#355** (Book 1) | [WeRelate land grant transcript](https://www.werelate.org/wiki/Transcript:Land_Grants_of_Sevier_County) | **COMPILED** — no acreage in transcript |
-| **Richard Ragan** | **#300** | [Genealogy Trails Sevier index](https://genealogytrails.com/tenn/sevier/lgSevier.html) | **COMPILED** — numbering may differ by book |
-| **Timothy Ragan** | **#1358** | [Genealogy Trails lgSevier.html](https://genealogytrails.com/tenn/sevier/lgSevier.html) | **COMPILED** |
+| **Richard Ragan** | **#355** (Book 1) | [WeRelate transcript](https://www.werelate.org/wiki/Transcript:Land_Grants_of_Sevier_County) | **COMPILED** — see [SEVIER-RAGAN-LAND.md](./SEVIER-RAGAN-LAND.md) |
+| ~~Richard #300~~ | **#300 = Jean Calvert** (Book 1) | WeRelate transcript | **Corrected** (was mis-cited as Ragan) |
+| **Timothy Ragan** | **#1290** (Book 2) | WeRelate transcript | **COMPILED** — Gatlinburg Timothy line |
 
-**Interpretation:** A Richard Ragan held French Broad / Sevier territory while Rockingham Richard was alive — likely a **son or nephew** migrating before death (1794 Richard or Gatlinburg line), not the 1827 decedent personally. Pull **Tennessee State Library** microfilm for grant #300/355 for dates and chain of title.
+**Interpretation:** Grant **#355** may attach to **Richard Reagan (1794)** or another early Ragan heir; grant **#1290** aligns with **Timothy**. Pull TSLA microfilm for dates and metes-and-bounds; do not merge Dupont and Gatlinburg Richards without deeds.
 
 ## Rockingham County VA — next primary pulls
 
