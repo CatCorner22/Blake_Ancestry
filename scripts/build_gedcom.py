@@ -160,10 +160,12 @@ def build() -> str:
         "F",
         i_alan,
         i_debra,
-        evidence="COMPILED",
+        marriage="1980",
+        marriage_place="Sevier, Tennessee, USA",
+        evidence="FAMILY",
         notes=[
-            "Marriage date/place not yet in open indexes",
-            "If Blake b. Jan 1982 legit: check Fox vol. 4 (1972-1981); if 1982-1986 see VITALS-TRACKER gap",
+            "Marriage year 1980 per Blake (family); day/month and license image still OPEN",
+            "Verify in Fox Official Marriage Records vol. IV (1972-1981), McClung 976.87 SEVIER V. 4",
         ],
         children=[i_blake, i_clint],
     )

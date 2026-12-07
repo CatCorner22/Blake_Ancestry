@@ -10,7 +10,7 @@ Use this with your **paid Ancestry** login at home. Create a tree: **Blake Reaga
 |--------|---------------|---------------------------|
 | Blake Alan Reagan | b. 1982, Knox Co. TN | Tennessee Birth Records; U.S. Public Records Index |
 | Clint Tyler Reagan | d. 6 Aug 2005, Seymour | Tennessee Deaths 1969–2009; Newspapers.com (*News-Sentinel*) |
-| Alan K. Reagan + Debra Seagle | Marriage c. 1980–1985, Sevier/Knox | *Tennessee, U.S., Marriage Records, 1780–2002*; **marriage certificate index** (Smokykin **S58** format: groom `REAGAN ALAN K`, bride `SEAGLE DEBRA` — mirror [Kevin Alan Reagan file 07926, 9 Mar 1985](https://www.smokykin.com/tng/familygroup.php?familyID=F18257&tree=Smokykin)); Fox vol. **4** (≤1981) or county film **1982–1986** (`VITALS-TRACKER.md`) |
+| Alan K. Reagan + Debra Seagle | Marriage **1980** (**FAMILY**); confirm Sevier/Knox | *Tennessee, U.S., Marriage Records, 1780–2002*; Fox **vol. IV (1972–1981)** / Smokykin **S149**; S58 index groom `REAGAN ALAN K`, bride `SEAGLE DEBRA` |
 | Alan + **Lisa** (prior) | Groom Reagan, Alan; counties Knox + Sevier | Same marriage collection + *Tennessee, U.S., Divorce Records* |
 
 **If no hit:** Order Sevier marriage book vol. 3–4 lookup at [McClung Historical Collection](https://www.knoxlib.org/locations/mcclung-collection) — 976.87 SEVIER.
