@@ -7,6 +7,13 @@ Genealogy, DNA, and confirmed-record research for **Blake Alan Reagan** and alli
 - [BLAKE-REAGAN-GENEALOGY.md](./BLAKE-REAGAN-GENEALOGY.md) — pedigree through **Maj. Richard Ragan (Rev. War pension R8557)**; McCarter/Ogle 1804 pioneers; DNA; Clint autopsy.
 - [ANCESTRY-CLICK-GUIDE.md](./ANCESTRY-CLICK-GUIDE.md) — step-by-step Ancestry searches for your subscription.
 
+## GEDCOM and research tracks
+
+- [gedcom/blake-reagan-confirmed.ged](./gedcom/blake-reagan-confirmed.ged) — importable tree (regenerate with `python3 scripts/build_gedcom.py`).
+- [GEDCOM-IMPORT.md](./GEDCOM-IMPORT.md) — Ancestry upload and privacy.
+- [VITALS-TRACKER.md](./VITALS-TRACKER.md) — Knox/Sevier birth and marriage targets (track **B**).
+- [VIRGINIA-REAGAN-LINE.md](./VIRGINIA-REAGAN-LINE.md) — pre-1794 deeds and pension **R8557** (track **A**).
+
 ## Status
 
 Last updated **2026-12-07**. Primary geography: **Sevier, Knox, and Blount counties, Tennessee**; deeper Reagan line **Dupont / Bluff Mountain** (Richard Reagan & Phoebe Samples).
